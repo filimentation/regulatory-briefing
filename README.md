@@ -28,8 +28,10 @@ The output is intended for CISO, CIO, compliance, and executive readers who need
 │       └── daily-briefing.yml
 ├── briefings/
 │   ├── .gitkeep
-│   ├── 2026-09-12.md
-│   └── 2026-09-17.md
+│   ├── 2026-12-18.md
+│   └── archive/
+│       ├── 2026-09-12.md
+│       └── 2026-10-07.CEO-PRESIDENT.md
 ├── scripts/
 │   ├── generate_briefing.py
 │   └── requirements.txt
@@ -84,7 +86,7 @@ These are defined in `NEWS_SOURCES` inside `generate_briefing.py`.
 Each generated briefing is saved in the `briefings/` directory using a date-based filename:
 
 ```text
-briefings/2026-09-17.md
+briefings/2026-12-18.md
 ```
 
 Each briefing includes:
@@ -96,6 +98,8 @@ Each briefing includes:
 - "Business impact" implications
 - source links
 - summary counts by source and total items
+
+Daily briefings from September through November 2026 are stored in `briefings/archive/`. Monthly briefings remain in `briefings/`.
 
 ### RSS feed
 
